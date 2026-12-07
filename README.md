@@ -170,7 +170,7 @@ The complete penetration testing report contains:
 - Risk assessments.
 - Recommended remediation steps.
 
-**Report File:** `M4_Report/Mediroza_Pentest_Report_FINAL.pdf`
+**Report File:** `Mediroza_Penetration_Test_Report.docx`
 
 ---
 
